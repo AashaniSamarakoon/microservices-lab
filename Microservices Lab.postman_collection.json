@@ -1,0 +1,118 @@
+{
+	"info": {
+		"_postman_id": "49cf5a81-df55-4866-a05d-8d4a9d1b2dac",
+		"name": "Microservices Lab",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "33635417"
+	},
+	"item": [
+		{
+			"name": "GET All Items",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/items"
+			},
+			"response": []
+		},
+		{
+			"name": "POST New Item",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "\"Headphones\"",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/items"
+			},
+			"response": []
+		},
+		{
+			"name": "GET Item by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/items/0"
+			},
+			"response": []
+		},
+		{
+			"name": "GET All Orders",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/orders"
+			},
+			"response": []
+		},
+		{
+			"name": "POST New Order",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"item\": \"Laptop\",\r\n  \"quantity\": 2,\r\n  \"customerId\": \"C001\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/orders"
+			},
+			"response": []
+		},
+		{
+			"name": "GET Order by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/orders/1"
+			},
+			"response": []
+		},
+		{
+			"name": "Test PAYMENT SERVICE",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/payments"
+			},
+			"response": []
+		},
+		{
+			"name": "POST Process Payment",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"orderId\": 1,\r\n  \"amount\": 1299.99,\r\n  \"method\": \"CARD\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:8080/payments/process"
+			},
+			"response": []
+		},
+		{
+			"name": "GET Payment by ID",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:8080/payments/1"
+			},
+			"response": []
+		}
+	]
+}
